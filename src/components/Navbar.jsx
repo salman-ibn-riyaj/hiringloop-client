@@ -49,7 +49,7 @@ export default function Navbar() {
             {/* Links */}
             <div className="flex items-center gap-8 px-4 xl:gap-12">
               <Link
-                href="#"
+                href="/jobs"
                 className="text-[15px] font-medium text-white/90 transition hover:text-white xl:text-[17px]"
               >
                 Browse Jobs
@@ -121,7 +121,7 @@ export default function Navbar() {
             <div className="rounded-3xl border border-white/5 bg-[#17171d]/95 p-5 shadow-[0_8px_30px_rgba(0,0,0,0.35)] backdrop-blur-xl">
               <div className="flex flex-col gap-5">
                 <Link
-                  href="#"
+                  href="/jobs"
                   className="text-[16px] font-medium text-white/90 transition hover:text-white"
                   onClick={() => setIsOpen(false)}
                 >
